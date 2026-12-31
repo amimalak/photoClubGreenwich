@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">   <!-- note to self, review the types just like javas data types-->
+
+<head> 
+    <title> Submit a Photograph</title>
+</head>
+<body>
+    <h1>Submit a Photograph</h1>
+    <h2>Share your perspective of New York with our Community</h2>
+
+
+    <form>  <!-- use form instead of div bc ur collecing and submitting info, then use div to group, use label instead of  h2-->
+
+        <div>
+        <label> Photographer's Name </label>
+        <input type = "text" placeholder = "Your full name">         <!-- easy way to remember, think of it like pythons input("")-->
+        </div>
+
+        <div> 
+            <label> Email address </label>
+            <input type="email" placeholder="Your university email"> <!-- no closing slash bc its a void tag, placeholder desplays-->
+        </div>
+       
+        
+        <div>
+            <label> Location </label>
+            <input type = "text"  placeholder = "e.g. Soho, Astoria, My Kitchen ">
+        </div>
+       
+        <div>
+            <label> Camera and lens or Device</label>
+            <input type = "text" placeholder = "e.g. Sony A7 III, 35mm lens; iPhone 13 Pro" >
+        </div>
+      
+        <div>
+            <label> Photo Caption </label>
+            <textarea placeholder="Briefly tell us about your photograph..." maxlength="300" rows="4"></textarea> <!-- max 300 characters-->
+            <p>Maximum 300 characters.</p>
+    
+    
+        </div>
+       
+
+
+   
+        <div>
+            <label>Upload your photograph</label>
+            <input type="file" accept="image/jpeg,image/png,.heic">
+            <p>Accepted file formats: JPG, PNG or HEIC.</p>
+        </div>
+        
+        <button type="reset">Clear all</button>
+        <button type="submit">Submit for approval</button>
+        
+        </form>
+<p>
+    All submissions are reviewed on a rolling basis before being featured on our website
+</p>
+</body>
+</html>
