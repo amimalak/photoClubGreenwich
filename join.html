@@ -1,131 +1,170 @@
 <!DOCTYPE html>
 <html lang="en">
+    <!--language of the site -->
 
+    <!-- Website information -->
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Join Photo Club Greenwich</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
 </head>
 
-<body>
-    <a href="index.html">← Back to homepage</a>
-    <h1>Join Photo Club Greenwich</h1>
+<!-- Visible website content -->
 
-    <p>Find your photography community in New York City.</p>
+<body class="join-page">
 
-    <form>
-        <div>
-            <label>
-                Full name
-                <input type="text" placeholder="Your full name">
+    <!-- Header and club branding -->
+
+    <header class="join-header">
+
+        <a class="back-link" href="index.html">
+            ← Back to homepage
+        </a>
+
+        <a class="club-wordmark" href="index.html">
+            Photo Club Greenwich
+        </a>
+
+    </header>
+
+    <h1>Join the Club</h1>
+
+    <p class="join-subtitle">
+        For university students and recent graduates in NYC.
+    </p>
+
+
+    <!-- Membership registration form -->
+
+    <form id="join-form">
+
+        <!-- Step 1: Personal information -->
+
+        <section id="step-one">
+
+            <div class="step-header">
+                <h2>Your information</h2>
+                <span>Step 1 of 2</span>
+            </div>
+
+            <!-- Progress indicator -->
+
+            <div class="progress-track">
+                <div class="progress-fill"></div>
+            </div>
+
+            <label for="full-name">Full name</label>
+
+            <input type="text" id="full-name" name="fullName"
+                   placeholder="Your full name" required>
+
+
+            <label for="email">University email address</label>
+
+            <input type="email" id="email" name="email"
+                   placeholder="Your university email" required>
+
+
+            <label for="university">University or college</label>
+
+            <input type="text" id="university" name="university"
+                   placeholder="Your university" required>
+
+
+            <label for="academic-status">Academic status</label>
+
+            <select id="academic-status" name="academicStatus" required>
+
+                <option value="" disabled selected>
+                    Select your academic status
+                </option>
+
+                <option value="freshman">Freshman</option>
+                <option value="sophomore">Sophomore</option>
+                <option value="junior">Junior</option>
+                <option value="senior">Senior</option>
+                <option value="graduate">Graduate student</option>
+                <option value="alumni">
+                    Alumni (within the past 3 years)
+                </option>
+                <option value="other">Other</option>
+
+            </select>
+
+            <button type="button" id="next-button" class="form-button">
+                Continue →
+            </button>
+
+        </section>
+
+
+        <!-- Step 2: Photography interests -->
+
+        <section id="step-two" hidden>
+
+            <div class="step-header">
+                <h2>Photography interests</h2>
+                <span>Step 2 of 2</span>
+            </div>
+
+            <div class="progress-track">
+                <div class="progress-fill complete"></div>
+            </div>
+
+
+            <label for="interests">
+                What events or activities would you like to see?
             </label>
-        </div>
 
-        <div>
-            <label>
-                University Email Address
-                <input type="email" placeholder="Your university email">
-            </label>
-        </div>
-
-        <div>
-            <label>
-                University or College
-                <input type = "text" placeholder = "eg. NYU, Cooper Union, Baruch College">
-            </label> 
-        </div>
-
-        <fieldset>
-            <legend> Academic Status</legend>
-
-            <div>
-            <label>
-                <input type = "radio" name = "year" value = "freshman">
-                Freshman
-            
-            </label>
-        </div>
-
-        <div>
-            <label>
-                <input type = "radio" name = "year" value = "Sophomore">
-                Sophomore
-            </label>
-        </div>
-
-        <div>
-            <label>
-                <input type = "radio" name="year" value = "Junior">
-                Junior
-            </label>
-        </div>
-
-            <div>
-            <label>
-                <input type = "radio" name = "year" value = "Senior">
-                Senior
-            </label>
-        </div>
-
-        <div>
-            <label>
-                <input type = "radio" name = "year" value = "Other">
-                Other
-            </label>
-        </div>
+            <textarea id="interests" name="interests" rows="4"
+                placeholder="e.g. Photo walks, workshops or exhibitions"></textarea>
 
 
-        <div>
-            <label>
-                <input type = "radio" name = "year" value = "Grad Student">
-                Grad Student
-            </label>
-        </div>
-        <div>
-            <label>
-                <input type="radio" name="year" value="alumni">
-                Alumni (graduated within the past 3 years)
-            </label>
-        </div>
+            <label for="comments">Any questions or comments?</label>
+
+            <textarea id="comments" name="comments" rows="4"
+                placeholder="Let us know!"></textarea>
 
 
+            <!-- Newsletter subscription -->
+
+            <div class="newsletter-option">
+
+                <input type="checkbox" id="newsletter" name="newsletter">
+
+                <label for="newsletter">
+                    I'd like to receive updates about upcoming events
+                    and club activities.
+                </label>
+
+            </div>
+
+            <p class="form-note">You can unsubscribe at any time.</p>
 
 
-        </fieldset>
+            <!-- Form navigation buttons -->
 
-        <button type = "button">Next </button>
+            <button type="button" id="back-button" class="secondary-button">
+                ← Back
+            </button>
+
+            <button type="submit" class="form-button">
+                Join the Club
+            </button>
+
+            <p id="form-message" role="status"></p>
+
+        </section>
 
     </form>
 
-    <h2>Photography Interests</h2>
+    <!-- Connect JavaScript -->
 
-    <div>
-        <label>
-            What events or activities would you like to see?
-            <textarea name="interests" rows="4"
-                placeholder="e.g. Photo walks, workshops, day trips or exhibitions"></textarea>
-        </label>
-    </div>
-
-    <div>
-        <label>
-            Any questions or comments?
-            <textarea name="comments" rows="4"
-                placeholder="Let us know!"></textarea>
-        </label>
-    </div>
-
-    <div>
-        <label>
-            <input type="checkbox" name="receiveUpdates" value="yes" checked>
-            I'd like to receive updates about upcoming events and club activities.
-        </label>
-
-        <p>You can unsubscribe at any time.</p>
-    </div>
-
-    <button type="reset">Clear all</button>
-    <button type="submit">Join the Club</button>
-
-</form>
+    <script src="join.js"></script>
 
 </body>
 </html>
