@@ -5,28 +5,34 @@
   <!-- Website information -->
   <head>
     <title>Photo Club Greenwich</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
   </head>
   <!--head, whats head for? info intended for browser. instruction about website -->
   <!-- Visible website content ,whats body for? actual content of site for viewer -->
   <body>
-    <nav> <!-- navigation bar -->
+    <nav>
+        <div class="nav-links">
+    
+            <a href="index.html">
+                <img class="logo" src="images/White vintage camera icon.png" alt="Photo Club Greenwich">
+            </a>
+    
+            <a href="#about">About</a>
+            <a href="#team">Our Team</a>
+            <a href="events.html">Events</a>
+            <a href="gallery.html">Gallery</a>
+    
+        </div>
+    
         <div>
-        <a href = "#about">About</a> 
-        
-        <a href="#team">Our Team</a>
-        <a href= "events.html"> Events</a>
-       
-        <a href= "gallery.html"> view the gallery</a>
-       
-    </div>
-        <div>
-            <a href= "join.html"> Join the Club</a>
+            <a class="join-button" href="join.html">Join the Club</a>
         </div>
     </nav>
 
-
+    <main>
     <h1>Photo Club Greenwich</h1>
-    <h2>For university students and recent graduates in NYC</h2>
+    <h2 class ="club-title"> For university students and recent graduates in NYC</h2>
 
     <figure>
         <img src = "images/placeholder.jpg" alt= "temporary image">
@@ -114,7 +120,7 @@
     <div>
 
         <h2>Recent Photos</h2>
-        <a href= "gallery.html"> view the gallery</a>
+        <a class = "underlined link" href= "gallery.html"> view the gallery</a>
 
       
        
@@ -144,7 +150,7 @@
         </ol>
         <p>Want your photo featured on our home page and gallery?</p>
 
-        <a href = "submit.html"> Submit a photo</a>
+        <a class= "underlined-link" href = "submit.html"> Submit a photo</a>
     
     </div>
 
@@ -179,16 +185,16 @@
         <div>
             <h3>Contact us</h3>
             <p>Have a question, suggestion or collab in mind? We'd love to hear from you.</p>
-            <a href="mailto:photoclubgreenwich@gmail.com">Get in touch</a>
+            <a class= "underlined-link" href="mailto:photoclubgreenwich@gmail.com">Get in touch</a>
         </div>
     
         <div>
             <h3>Join our team</h3>
             <p>Help shape our photography community, organise events and bring people together</p>
-            <a href="https://forms.gle/PSn7XRKmHWWAhBv46">Apply for a role</a>
+            <a class = "underlined-link" href="https://forms.gle/PSn7XRKmHWWAhBv46">Apply for a role</a>
         </div>
     </div>
-
+</main>
 
       <footer style="background-color: #0c192e; color: white;">
         <p>© 2027 Photo Club Greenwich</p>
@@ -203,6 +209,7 @@
             </a>
         </div>
     </footer>
+    <script src="script.js"></script>
 
   </body>
 </html>
